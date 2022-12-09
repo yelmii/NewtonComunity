@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>출석관리 | 뉴턴(New Badminton)</title>
+  <link rel="stylesheet" href="../css/mobile.css">
+
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+  <h1 class="logo"><a href="index.html"><img src="../images/logo.png" alt="뉴턴 로고"></a></h1>
+  <div class="log-wrap">
+    <div class="log">
+      <a href="menu.html">홈</a> >
+      <a href="fee.html">회비관리</a> 
+    </div>
+  </div>
+  <main class="main">
+    <h2>회비관리</h2>
+    <div class="flex attendance-control mb-10">
+        <input type="month" class="date" value="2022-07">
+        <form action="#">
+            <div class="btn-right">
+                <label class="state-btn">
+                    <input type="checkbox" hidden>
+                    <span class="state-name gn-line">제출<span class="count-circle bg-green">1</span></span>
+                </label>
+                <label class="state-btn">
+                    <input type="checkbox" hidden>
+                    <span class="state-name y-line">
+                        개인사정 <span class="count-circle bg-yellow">1</span>
+                    </span>
+                </label>
+                <label class="state-btn">
+                    <input type="checkbox" hidden>
+                    <span class="state-name r-line">미제출<span class="count-circle bg-red">1</span></span>
+                </label>
+                <input type="reset" class="reset">
+            </div>
+        </form>
+    </div>
+    <input type="text" class="search mb-10 width-100" placeholder="이름 검색">
+    <ul class="attendance-list">
+        <li>
+            <div class="flex">
+                <div class="user-name">최예림 <span class="user-info">1997 / 2022-06-01</span></div>
+                <div class="btn-right">
+                    <a href="#none" onclick="toggleOn(this)" class="btn-green">제출</a>
+                    <a href="#none" onclick="toggleOn(this)" class="btn-yellow">개인사정</a>
+                    <a href="#none" onclick="toggleOn(this)" class="btn-red">미제출</a>
+                </div>
+            </div>
+        </li>
+        <li>
+            <div class="flex">
+                <div class="user-name">최예림 <span class="user-info">1997 / 2022-06-01</span></div>
+                <div class="btn-right">
+                    <a href="#none" onclick="toggleOn(this)" class="btn-green">제출</a>
+                    <a href="#none" onclick="toggleOn(this)" class="btn-yellow">개인사정</a>
+                    <a href="#none" onclick="toggleOn(this)" class="btn-red">미제출</a>
+                </div>
+            </div>
+            <div class="flex text-area">
+                <input type="text" placeholder="사유를 작성하세요." class=" width-90">
+                <button type="button" class="btn-gray">저장</button>
+            </div>
+        </li>
+    </ul>
+</main>
+</body>
+<script src="../js/script.js"></script>
+
+</html>

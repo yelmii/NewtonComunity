@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>자유게시판 | 뉴턴(New Badminton)</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="../images/facicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/facicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../images/facicon/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="../css/style.min.css">
+
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+  <div class="flex wrap">
+    <nav class="nav">
+      <h1 class="logo"><a href="../index.html"><img src="../images/logo.png" alt="뉴턴 로고"></a></h1>
+      <ul class="dep1">
+        <li>
+          <a href="../index.html" class="attendance">출석관리</a>
+        </li>
+        <li>
+          <a href="../html/fee.html" class="fee">회비관리</a>
+        </li>
+        <li>
+          <a href="../html/stats.html" class="stats">통계</a>
+        </li>
+        <li>
+          <a href="../html/member.html" class="member">회원관리</a>
+          <ul class="dep2 hidden">
+            <li><a href="../html/member.html">회원관리</a></li>
+            <li><a href="../html/withdrawalMember.html">탈퇴회원관리</a></li>
+          </ul>
+
+        </li>
+        <li>
+          <a href="../html/notice.html" class="notice">공지사항</a>
+        </li>
+        <li class="active">
+          <a href="../html/community.html" class="community">자유게시판</a>
+        </li>
+        <li>
+          <a href="../html/album.html" class="album">앨범</a>
+        </li>
+        <li>
+          <a href="../html/vote.html" class="vote">투표</a>
+        </li>
+        <li>
+          <a href="../html/proposal.html" class="proposal">건의하기</a>
+        </li>
+      </ul>
+      <div class="open-chat-wrap">
+        <a href="https://open.kakao.com/o/scjIcLxe" target="_blank" class="open-chat">
+          <img src="../images/sns_kakao.png" alt="카카오톡 아이콘" class="kakaotalk">
+          <span>카카오톡 <br> 1:1 문의하기</span>
+        </a>
+      </div>
+    </nav>
+    <main class="main is-aside">
+      <div class="main-header">
+        <h2 class="mb-30">자유게시판</h2>
+        <div class="btn-new-post-wrap">
+          <a href="community_creat.html" class="btn-new-post hide-font">새 게시글 작성</a>
+        </div>
+      </div>
+      <div class="coumunity-content-wrap">
+        <ul>
+          <li>
+            <div class="flex content-header">
+              <div class="mark-wrap">
+                <span class="mark-power2"></span>
+                <a href="member_detail.html" class="name">최예림 <span class="sub">운영진</span></a>
+              </div>
+              <p class="content-date">2022년 08월 22일 오후 5시 16분</p>
+            </div>
+            <h3 class="content-title">게시글 제목이 들어갑니다.</h3>
+            <p class="content">게시글 내용이 들어갑니다. 이건 게시글에 글만 작성했을 경우입니다. 우리 거선의 가치를 피는 이상의 피다. 살 그들의 이상 사라지지 수 그들의 뜨고, 기관과
+              것이다. 얼음과 앞이 영락과 이상 고동을 귀는 부패를 보라. 물방아 바로 없는 것이다. 어디 용감하고 있음으로써 봄바람이다. 따뜻한 노년에게서 오아이스도 이상이 있으랴? 새가 동산에는
+              할지라도 인간에 위하여 살았으며, 곳이 방지하는 웅대한 운다. 얼마나 인간의 희망의 이상을 아름다우냐? 힘차게 청춘이 이것은 운다. 없는 든 천자만홍이 실로 할지라도 앞이 끓는다. 천고에
+              가장 새 그림자는 옷을 어디 바로 천자만홍이 보라.
+
+            </p>
+            <div class="btn-comment-wrap">
+              <div class="btn-left ">
+                <div class="like-wrap">
+                  <a href="#none">좋아요 <span class="community-count">30</span></a>
+                  <!-- 좋아요리스트 -->
+                  <ul class="like-list hidden">
+                    <li class="btn-left">
+                      <div class="mark-power1"></div>
+                      김하민
+                    </li>
+                    <li class="btn-left">
+                      <div class="mark-power2"></div>
+                      최예림
+                    </li>
+                    <li class="btn-left">
+                      <div class="mark-power3"></div>
+                      배정현
+                    </li>
+                  </ul>
+                  <!-- //좋아요리스트 -->
+                </div>
+                <a href="#none">댓글 <span class="community-count">10</span></a>
+
+              </div>
+              <div class="btn-right">
+                <a href="#none" class="btn-like hide-font on">좋아요</a>
+                <a href="community_detail.html" class="btn-comment hide-font">댓글작성</a>
+                <div class="share-wrap">
+                  <a href="#none" class="btn-share hide-font" onclick="FnToggleOn(this ,'shareBox1', true)">공유하기</a>
+                  <!-- 공유하기 박스 -->
+                  <div id="shareBox1" class="share-box hidden">
+                    <div class="share-icon-wrap">
+                      <a href="#none" class="icon-facebook">
+                        <img src="../images/sns_facebook.png" alt="페이스북">
+                        페이스북
+                      </a>
+                      <a href="#none" class="icon-instagram">
+                        <img src="../images/sns_instagram.png" alt="인스타그램">
+                        인스타그램
+                      </a>
+                      <a href="#none" class="icon-kakaotalk">
+                        <img src="../images/sns_kakao.png" alt="카카오톡">
+                        카카오톡
+                      </a>
+                    </div>
+                    <div class="flex">
+                      <a href="#none" class="url" title="주소 복사하기">https//</a>
+                      <button type="button">링크복사</button>
+                    </div>
+                    <!-- //공유하기 박스 -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="flex content-header">
+              <div class="mark-wrap">
+                <span class="mark-power1"></span>
+                <a href="member_detail.html" class="name">김하민 <span class="sub">모임장</span></a>
+              </div>
+              <p class="content-date">2022년 08월 22일 오후 5시 16분</p>
+            </div>
+            <h3 class="content-title">게시글 제목이 들어갑니다.</h3>
+            <p>게시글 내용이 들어갑니다. 이건 게시글에 사진을 첨부했을 경우입니다. 가슴에 대한 구하기 청춘의 이상은 같이 이것이야말로 가치를 말이다. 피부가 이것이야말로 풀밭에 사막이다. 발휘하기
+              인생을 꽃이 말이다. 따뜻한 군영과 할지라도 목숨이 있는가? 가진 미인을 우리 이 자신과 유소년에게서 스며들어 말이다. 온갖 뭇 같으며, 얼음이 못할 오아이스도 뿐이다. 얼마나 사랑의 든
+              하여도 장식하는 인생에 듣는다. 우는 스며들어 광야에서 사막이다. 하는 인생의 찾아다녀도, 것이다. 속에서 봄날의 이상은 피는 못할 이상이 있는가? 아름답고 봄날의 사람은 보라.
+
+            </p>
+            <div class="img-wrap">
+              <ul>
+                <li><img src="../images/sample1.jpg" alt=""></li>
+                <li><img src="../images/sample2.jpg" alt=""></li>
+                <li><img src="../images/sample3.jpg" alt=""></li>
+                <li><img src="../images/sample3.jpg" alt=""></li>
+              </ul>
+            </div>
+            <div class="btn-comment-wrap">
+              <div class="btn-comment-left ">
+                <a href="#none">좋아요 <span class="community-count">30</span></a>
+                <a href="#none">댓글 <span class="community-count">10</span></a>
+              </div>
+              <div class="btn-comment-right">
+                <a href="#none" class="btn-like hide-font">좋아요</a>
+                <a href="community_detail.html" class="btn-comment hide-font">댓글작성</a>
+                <div class="share-wrap">
+                  <a href="#none" class="btn-share hide-font" onclick="FnToggleOn(this ,'shareBox2', true)">공유하기</a>
+                  <!-- 공유하기 박스 -->
+                  <div id="shareBox2" class="share-box hidden">
+                    <div class="share-icon-wrap">
+                      <a href="#none" class="icon-facebook">
+                        <img src="../images/sns_facebook.png" alt="페이스북">
+                        페이스북
+                      </a>
+                      <a href="#none" class="icon-instagram">
+                        <img src="../images/sns_instagram.png" alt="인스타그램">
+                        인스타그램
+                      </a>
+                      <a href="#none" class="icon-kakaotalk">
+                        <img src="../images/sns_kakao.png" alt="카카오톡">
+                        카카오톡
+                      </a>
+                    </div>
+                    <div class="flex">
+                      <a href="#none" class="url" title="주소 복사하기">https//</a>
+                      <button type="button">링크복사</button>
+                    </div>
+                    <!-- //공유하기 박스 -->
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </li>
+        </ul>
+      </div>
+    </main>
+    <aside class="aside">
+      <div class="aside-user-name-wrap">
+        <div class="mark mark-power1"></div>
+        최예림
+        <span class="user-title">운영진</span>
+      </div>
+      <div class="my-info-wrap">
+        <p class="my-info-title">나의 이번달 활동내역</p>
+        <div class="flex member-stats">
+          <span>총 출석일</span>
+          <span>8회</span>
+        </div>
+        <div class="flex member-stats">
+          <span>누적 패널티</span>
+          <span>1회</span>
+        </div>
+        <div class="flex member-stats">
+          <span>회비제출여부</span>
+          <span class="color-green">제출</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+</body>
+<script src="../js/script.js"></script>
+
+</html>

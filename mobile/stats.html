@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>출석관리 | 뉴턴(New Badminton)</title>
+  <link rel="stylesheet" href="../css/mobile.css">
+
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+  <h1 class="logo"><a href="index.html"><img src="../images/logo.png" alt="뉴턴 로고"></a></h1>
+  <div class="log-wrap">
+    <div class="log">
+      <a href="menu.html">홈</a> >
+      <a href="statistics.html">통계</a> 
+    </div>
+  </div>
+  <main class="main">
+    <h2>통계</h2>
+    <div class="btn-right mb-10">
+        <input type="month" class="date" value="2022-09">
+    </div>
+
+    <input type="text" class="search mb-10 width-100" placeholder="이름 검색">
+    <table class="stats-table">
+        <colgroup>
+            <col width="18%">
+            <col width="18%">
+            <col width="18%">
+            <col width="15.3%">
+            <col width="15.3%">
+            <col width="15.3%">
+        </colgroup>
+        <thead>
+            <tr>
+                <th><a href="#none" onclick="iconRotate(this)">이름 </a></th>
+                <th><a href="#none" onclick="iconRotate(this)">출생년도 </a></th>
+                <th><a href="#none" onclick="iconRotate(this)">가입일 </a></th>
+                <th><a href="#none" onclick="iconRotate(this)">회비 </a></th>
+                <th><a href="#none" onclick="iconRotate(this)">출석일 </a></th>
+                <th><a href="#none" onclick="iconRotate(this)">패널티 </a></th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>최예림</td>
+                <td>1997</td>
+                <td>2019 <br> 01.01</td>
+                <td>제출</td>
+                <td class="color-green font-weight-700">9일</td>
+                <td>0회</td>
+            </tr>
+            <tr>
+                <td>최예림</td>
+                <td>1997</td>
+                <td>2019 <br> 01.01</td>
+                <td class="color-red font-weight-700">미제출</td>
+                <td>5일</td>
+                <td>0회</td>
+            </tr>
+            <tr>
+                <td>최예림</td>
+                <td>1997</td>
+                <td>2019 <br> 01.01</td>
+                <td class="color-yellow font-weight-700">개인사유</td>
+                <td>5일</td>
+                <td class="color-red font-weight-700">2회</td>
+            </tr>
+        </tbody>
+    </table>
+
+</main>
+</body>
+<script src="../js/script.js"></script>
+
+</html>

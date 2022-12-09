@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>공지사항 | 뉴턴(New Badminton)</title>
+  <link rel="stylesheet" href="../css/mobile.css">
+
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+  <h1 class="logo"><a href="index.html"><img src="../images/logo.png" alt="뉴턴 로고"></a></h1>
+  <div class="log-wrap">
+    <div class="log">
+      <a href="menu.html">홈</a> >
+      <a href="notice.html">공지사항</a> >
+      <a href="notice_creat.html">글쓰기</a>
+    </div>
+  </div>
+  <main class="main">
+    <div class="flex mb-10 m-title">
+      <input type="text" placeholder="제목을 작성하세요.">
+      <select>
+        <option>자유게시판</option>
+        <option>공지사항</option>
+        <option>투표</option>
+      </select>
+    </div>
+    <textarea class="width-100 m-wright-area" asp-for="Contents" placeholder="내용을 작성하세요."
+      id="richTextEditor"></textarea>
+    <div class="mb-10 btn-right">
+      <label class="checkbox" onclick="checked('mustRead')"> <input type="checkbox" name="mustRead"> 필독글로 지정합니다</label>
+    </div>
+    <div class="btn-center">
+      <button type="button" class="btn-primary">저장</button>
+      <button type="button" class="btn">취소</button>
+    </div>
+
+  </main>
+</body>
+<script src="../js/script.js"></script>
+
+</html>

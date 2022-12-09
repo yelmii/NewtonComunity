@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>회원관리 | 뉴턴(New Badminton)</title>
+  <link rel="stylesheet" href="../css/mobile.css">
+
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+  <h1 class="logo"><a href="index.html"><img src="../images/logo.png" alt="뉴턴 로고"></a></h1>
+  <div class="log-wrap">
+    <div class="log">
+      <a href="menu.html">홈</a> >
+      <a href="member.html">회원관리</a> > 
+      <a href="menu.html">회원정보</a> 
+    </div>
+  </div>
+  <main class="main">
+    <h2>회원정보</h2>
+    <h3 class="sub-title mb-10">기본정보</h3>
+    <table class="creat-table mb-10">
+        <colgroup>
+            <col width="15%">
+            <col width="25%">
+            <col width="15%">
+            <col width="25%">
+        </colgroup>
+        <tr>
+            <th>이름</th>
+            <td>최예림</td>
+            <th>닉네임</th>
+            <td>최예림</td>
+        </tr>
+        <tr>
+            <th>가입일</th>
+            <td>2019-01-01</td>
+            <th>탈퇴일</th>
+            <td>-</td>
+        </tr>
+        <tr>
+            <th>직급</th>
+            <td>모임원</td>
+            <th>탈퇴일</th>
+            <td>-</td>
+        </tr>
+    </table>
+    <div class="btn-right  mb-30">
+        <button type="button" class="btn-small">운영진 등록</button>
+    </div>
+    <div class="flex stats-title" >
+        <h3 class="sub-title">활동내역</h3>
+        <input type="month" class="date" value="2022-09">
+    </div>
+    <ul class="flex card-wrap">
+        <li class="card">
+            <h4 class="mb-10">8월</h4>
+            <div class="mb-10 flex">
+                출석 <span>7회</span>
+            </div>
+            <div class="mb-10 flex">
+                회비제출 <span class="color-red font-weight-700">미제출</span>
+            </div>
+            <div class="mb-10 flex"> 
+                패널티 <span >1회</span>
+            </div>
+        </li>
+        <li class="card">
+            <h4 class="mb-10">9월</h4>
+            <div class="mb-10 flex">
+                출석 <span class=" color-green font-weight-700">10회</span>
+            </div>
+            <div class="mb-10 flex">
+                회비제출 <span >제출</span>
+            </div>
+            <div class="mb-10 flex"> 
+                패널티 <span class="color-red font-weight-700">2회</span>
+            </div>
+        </li>
+        <li class="card">
+            <h4 class="mb-10">10월</h4>
+            <div class="mb-10 flex">
+                출석 <span class=" color-green font-weight-700">10회</span>
+            </div>
+            <div class="mb-10 flex">
+                회비제출 <span >제출</span>
+            </div>
+            <div class="mb-10 flex"> 
+                패널티 <span class="color-red font-weight-700">2회</span>
+            </div>
+        </li>
+    </ul>
+
+</main>
+</body>
+<script src="../js/script.js"></script>
+
+</html>

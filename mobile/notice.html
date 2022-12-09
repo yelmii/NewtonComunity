@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>공지사항 | 뉴턴(New Badminton)</title>
+  <link rel="stylesheet" href="../css/mobile.css">
+
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+  <h1 class="logo"><a href="index.html"><img src="../images/logo.png" alt="뉴턴 로고"></a></h1>
+  <div class="log-wrap">
+    <div class="log">
+      <a href="menu.html">홈</a> >
+      <a href="notice.html">공지사항</a> 
+    </div>
+  </div>
+  <main class="main">
+    <h2>공지사항</h2>
+    <div class="btn-right mb-10">
+        <a href="notice_creat.html" class="btn-primary">글쓰기</a>
+      </div>
+      <table class="notice-list">
+        <colgroup>
+          <col width="5%">
+          <col width="50%">
+          <col width="20%">
+          <col width="25%">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>번호</th>
+            <th>제목</th>
+            <th>작성자</th>
+            <th>작성일</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="must-read mr-8">필독</span></td>
+            <td>
+              <div class="mark-wrap">
+                <a href="notice_detail.html" class="m-ellipsis">운영안내 운영안내 운영안내 운영안내 운영안내 운영안내 운영안내 운영안내 운영안내 </a> 
+                <a href="#none" class="color-red">[2]</a>
+                <span class="mark-img"></span>
+                <span class="mark-file"></span>
+
+              </div>
+            </td>
+            <td>
+              <div class="mark-wrap">
+
+                김하민 
+                <span class="mark-power1"></span>
+              </div>
+            </td>
+            <td>2022-08-23</td>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>
+              <div class="mark-wrap">
+                <a href="notice_detail.html" class="m-ellipsis">가입인사</a>
+                <span class="mark-new-post">N</span>
+              </div>
+            </td>
+            <td>
+              <div class="mark-wrap">
+                최예림<span class="mark-power2"></span>
+              </div>
+            </td>
+            <td>2022-08-23</td>
+          </tr>
+        </tbody>
+      </table>
+</main>
+</body>
+<script src="../js/script.js"></script>
+
+</html>

@@ -1,0 +1,53 @@
+.wrap {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .sign-in-box {
+    width: 50%;
+    max-width: 650px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 6rem 4rem;
+    position: relative;
+    * {
+      width: 100%;
+    }
+    .color-green {
+      font-weight: 600;
+      font-size: 1.1rem;
+
+    }
+    .userId,
+    .userPw,
+    .btn-sign-in {
+      padding: 1rem;
+      padding-left: 3rem;
+      border-radius: 50px;
+    }
+    .btn-sign-in {
+      background: $color-primary;
+      border: none;
+      color: #fff;
+      font-size: 1rem;
+      padding: 1rem;
+      &:hover{
+        background: $color-active;
+      }
+    }
+    .welcome {
+      position: absolute;
+      top: -55px;
+      left: 0;
+      font-size: 6rem;
+      font-weight: 800;
+      &.color-white {
+        color: #fff;
+        height: 55px;
+        overflow: hidden;
+      }
+    }
+    
+  }
+}

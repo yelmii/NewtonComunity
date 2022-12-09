@@ -1,0 +1,145 @@
+.aside {
+  width: 20%;
+  height: 100%;
+  padding: 2em 2em;
+  background: $color-sub;
+  border-left: 1px dashed $color-gray-3;
+  padding-bottom: 0;
+}
+.shadow-box {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 2px 4px 12px 4px rgba(0, 0, 0, 0.04);
+}
+.calendar-wrap {
+  @extend .shadow-box;
+  margin-bottom: 2rem;
+  padding: 1rem;
+}
+.month-wrap {
+  @extend .shadow-box;
+  margin-bottom: 2rem;
+  overflow: hidden;
+  padding: 0.4rem;
+}
+
+.today-list-wrap {
+  @extend .shadow-box;
+  padding: 1.4rem;
+  margin-bottom: 1rem;
+  .today-list-title {
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    .title{
+      line-height: 1px;
+    }
+  }
+
+  .today-list {
+    overflow-y: scroll;
+    @include grayScrollbar;
+    &.today-list-1 {
+      height: 120px;
+    }
+    &.today-list-2 {
+      height: 80px;
+    }
+    &.today-list-3 {
+      height: 80px;
+    }
+
+    li {
+      font-weight: 600;
+      .info {
+        font-weight: 400;
+        font-size: 0.8rem;
+        color: $color-gray-3;
+      }
+    }
+  }
+}
+
+.total-member-wrap {
+  @extend .shadow-box;
+  background: $color-primary;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+
+  .total-member-title {
+    font-weight: 900;
+    font-size: 1.5rem;
+    text-align: center;
+  }
+  .total-member {
+    font-weight: 600;
+    font-size: 1.5rem;
+    text-align: center;
+    .number {
+      font-weight: 900;
+      font-size: 5rem;
+      color: $color-sub;
+      line-height: 130%;
+    }
+  }
+}
+
+.member-stats{
+  @extend .shadow-box;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  font-weight: 700;
+  justify-content: space-between;
+}
+.add-member {
+  @extend .shadow-box;
+  padding: 1.5rem;
+  .tit{
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    font-size: 1.4rem;
+  }
+  label{
+    display: block;
+    width: 100%;  
+    font-weight: 600;
+    margin-bottom: 0.2rem;
+  }
+  input{
+    border: 0;
+    border-bottom: 1px solid $color-gray-2;
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1.2rem;
+    font-size: 0.8rem;
+  }
+}
+
+.aside-user-name-wrap{
+  font-size: 1.4rem;
+  text-align: right;
+  padding-bottom: 0.6rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid $color-primary;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 6px;
+  .mark{
+    align-self: center;
+  }
+}
+
+
+.my-info-wrap{
+  .my-info-title{
+    margin-bottom: 1rem;
+    font-weight: 600;
+  }
+  .member-stats{
+    font-weight: 500;
+  }
+}

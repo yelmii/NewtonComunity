@@ -1,0 +1,194 @@
+@font-face {
+  font-family: "AppleSDGothicNeo";
+  src: url(../font/AppleSDGothicNeoUL.ttf) format("truetype");
+  font-weight: 200;
+}
+@font-face {
+  font-family: "AppleSDGothicNeo";
+  src: url(../font/AppleSDGothicNeoR.ttf) format("truetype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "AppleSDGothicNeo";
+  src: url(../font/AppleSDGothicNeoM.ttf) format("truetype");
+  font-weight: 500;
+}
+@font-face {
+  font-family: "AppleSDGothicNeo";
+  src: url(../font/AppleSDGothicNeoSB.ttf) format("truetype");
+  font-weight: 600;
+}
+@font-face {
+  font-family: "AppleSDGothicNeo";
+  src: url(../font/AppleSDGothicNeoB.ttf) format("truetype");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "AppleSDGothicNeo";
+  src: url(../font/AppleSDGothicNeoH.ttf) format("truetype");
+  font-weight: 900;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+body {
+  width: 100%;
+  height: 100%;
+  color: #333;
+  @include font();
+}
+
+body.modal_open {
+  overflow: hidden;
+}
+
+img {
+  border: 0;
+  width: 100%;
+}
+a {
+  text-decoration: none;
+  color: #333;
+}
+ul,
+li,
+ol {
+  list-style: none;
+}
+.memo {
+  min-height: 200px;
+}
+address {
+  font-style: normal;
+}
+a {
+  color: #1a1a1a;
+}
+//제목 스타일 초기화
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 400;
+}
+//table
+tr,
+td,
+th {
+  font-weight: 400;
+}
+
+//form요소
+input {
+  @include font(600);
+  border: 1px solid $color-gray-1;
+  padding: 0.6rem;
+}
+input::placeholder {
+  @include font(600);
+}
+input:-ms-input-placeholder {
+  @include font();
+}
+input::-webkit-input-placeholder {
+  @include font();
+}
+textarea {
+  @include font();
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid $color-gray-1;
+  resize: none;
+}
+textarea::placeholder {
+  @include font();
+}
+select {
+  @include font(500);
+  padding: 0.6rem 1rem;
+  border: 1px solid $color-gray-1;
+  border-radius: 4px;
+}
+
+.flex {
+  display: flex;
+}
+.margin-auto{
+  margin: auto;
+}
+
+.mb-10 {
+  margin-bottom: 10px;
+}
+.mb-30 {
+  margin-bottom: 30px;
+}
+.mr-8 {
+  margin-right: 8px;
+}
+
+.bg-red {
+  background: $color-red;
+}
+.bg-green {
+  background: $color-green;
+}
+.bg-primary {
+  background: $color-primary;
+}
+.bg-yellow {
+  background: $color-yellow;
+}
+.bg-gray-2 {
+  background: $color-gray-2;
+}
+
+.width-80 {
+  width: 80%;
+}
+.width-90 {
+  width: 90%;
+}
+.width-100 {
+  width: 100%;
+}
+.height-200 {
+  height: 200px;
+}
+
+.hidden {
+  display: none;
+}
+
+.hide-font {
+  font-size: 0;
+  text-indent: -9999px;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+.gap-8 {
+  display: flex;
+  gap: 8px;
+}
+
+.ellipsis {
+  max-width: 450px;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  white-space: nowrap;
+  
+}
+.m-ellipsis{
+  @extend .ellipsis;
+  max-width: 70px;
+}

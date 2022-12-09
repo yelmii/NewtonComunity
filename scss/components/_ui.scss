@@ -1,0 +1,534 @@
+//button
+button {
+  cursor: pointer;
+  @include font();
+  @extend .btn;
+}
+.btn-right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+
+  a,
+  span {
+    font-size: 0.8rem;
+  }
+}
+.btn-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  a,
+  span {
+    font-size: 0.8rem;
+  }
+}
+.btn-left {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+
+  a,
+  span {
+    font-size: 0.8rem;
+  }
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.4rem 1rem;
+  border-radius: 4px;
+  font-weight: 700;
+  transition: background-color 0.2s;
+  font-size: 0.8rem;
+  background: #fff;
+  border: 2px solid $color-gray-4;
+  text-align: center;
+  &:hover {
+    background: $color-gray-4;
+    color: #fff;
+  }
+}
+
+.btn-red {
+  @extend .btn;
+  border: 2px solid $color-red;
+  &:hover,
+  &.on {
+    color: #fff;
+    font-weight: 600;
+    background: $color-red;
+  }
+}
+.btn-primary {
+  @extend .btn;
+  border: 2px solid $color-primary;
+  &:hover,
+  &.on {
+    color: #fff;
+    font-weight: 600;
+
+    background: $color-primary;
+  }
+}
+
+.btn-yellow {
+  @extend .btn;
+  border: 2px solid $color-yellow;
+  &:hover,
+  &.on {
+    color: #fff;
+    font-weight: 600;
+
+    background: $color-yellow;
+  }
+}
+.btn-green {
+  @extend .btn;
+  border: 2px solid $color-green;
+
+  &:hover,
+  &.on {
+    color: #fff;
+    font-weight: 600;
+    background: $color-green;
+  }
+}
+.btn-gray {
+  @extend .btn;
+  border: 2px solid $color-gray-4;
+
+  &:hover,
+  &.on {
+    color: #fff;
+    font-weight: 600;
+    background: $color-gray-4;
+  }
+}
+
+.state-btn {
+  cursor: pointer;
+}
+
+.count-circle {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  @include widHig(1rem, 1rem);
+  font-size: 0.6rem;
+  color: #fff;
+}
+.state-name {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+input[type="checkbox"]:checked ~ .gn-line {
+  border-bottom: 2px solid $color-green;
+}
+input[type="checkbox"]:checked ~ .y-line {
+  border-bottom: 2px solid $color-yellow;
+}
+input[type="checkbox"]:checked ~ .r-line {
+  border-bottom: 2px solid $color-red;
+}
+
+.reset {
+  border: 0;
+  @include font(700);
+  padding: 0.3rem 0.5rem;
+  font-size: 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  &:hover {
+    background: $color-gray-3;
+    color: #fff;
+  }
+}
+//up-file
+.up-file-wrap {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 4px;
+}
+.up-file-name {
+  width: 86%;
+  border: 1px solid $color-gray-1;
+  border-radius: 4px;
+  padding: 0.8rem;
+}
+.btn-up-file {
+  padding: 0.2rem;
+  width: 14%;
+}
+//form
+input.search {
+  border: 1px solid $color-gray-2;
+  border-radius: 10px;
+  padding: 0.8rem 1.6rem;
+  font-size: 14px;
+}
+
+.arrow-icon {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background: url(../images/arrow.png) no-repeat center;
+  background-size: contain;
+  &.rotate {
+    transform: rotate(180deg);
+  }
+}
+.btn-community-tab {
+  font-size: 20px;
+  font-weight: 600;
+  transition: 0.2s;
+  &.active,
+  &:hover {
+    color: $color-primary;
+  }
+}
+.btn-comment-wrap {
+  display: flex;
+  gap: 10px;
+  margin-top: 4rem;
+  margin-bottom: 0.8rem;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.btn-back {
+  width: 1.2rem;
+  height: 1.2rem;
+  background: url(../images/arrow.png) no-repeat center;
+  background-size: contain;
+  transform: rotate(-90deg);
+}
+.btn-small {
+  border: 1px solid $color-active;
+  font-weight: 500;
+  border-radius: 40px;
+  &:hover {
+    background: $color-active;
+  }
+}
+
+.checkbox {
+  border: 1px solid $color-gray-1;
+  padding: 0.6rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 500;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+  transition: 0.2s;
+  line-height: 0;
+  background: #fff;
+  &.checked,
+  &:hover {
+    border: 1px solid $color-active;
+    background: $color-active;
+    color: #fff;
+  }
+}
+
+// 답변 마크
+.mark {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 3rem;
+  height: 1.8rem;
+  background: $color-secondary;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 0.8rem;
+}
+
+//필독마크
+.mark-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+.must-read {
+  @extend .mark;
+  background-color: $color-red;
+  border-radius: 6rem;
+  width: 2.2rem;
+  height: 1.5rem;
+}
+
+//새게시글 마크
+.mark-new-post {
+  width: 16px;
+  height: 16px;
+  font-size: 10px;
+  font-weight: 400;
+  color: #fff;
+  background: $color-red;
+  display: flex;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+}
+//권한별 마크
+%mark-power {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+}
+.mark-power1 {
+  @extend %mark-power;
+  background: url(../images/icon_power_1.png) no-repeat center;
+  background-size: contain;
+}
+.mark-power2 {
+  @extend %mark-power;
+  background: url(../images/icon_power_2.png) no-repeat center;
+  background-size: contain;
+}
+.mark-power3 {
+  @extend %mark-power;
+  background: url(../images/icon_power_3.png) no-repeat center;
+  background-size: contain;
+}
+.mark-power4 {
+  @extend %mark-power;
+  background: url(../images/icon_power_4.png) no-repeat center;
+  background-size: contain;
+}
+//이미지마크
+.mark-img {
+  @extend %mark-power;
+  width: 14px;
+  height: 14px;
+  background: url(../images/icon_img.png) no-repeat center;
+  background-size: contain;
+}
+.mark-file {
+  @extend %mark-power;
+  width: 18px;
+  height: 18px;
+  background: url(../images/icon_file.png) no-repeat center;
+  background-size: contain;
+}
+
+//좋아요
+%icon-btn {
+  display: block;
+  width: 40px;
+  height: 40px;
+  transition: 0.2s;
+  border-radius: 25%;
+  border: 1px solid $color-gray-1;
+  position: relative;
+}
+%icon-after {
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  text-align: center;
+  font-size: 10px;
+  text-indent: 0;
+  width: 100%;
+  font-weight: 700;
+  color: $color-secondary;
+}
+
+.btn-like {
+  @extend %icon-btn;
+  background: url(../images/icon_like.png) #fff no-repeat center;
+  background-size: 20px;
+  &:hover,
+  &.on {
+    background: url(../images/icon_like_on.png) #fff no-repeat center 6px;
+    background-size: 14px;
+    border: 1px solid $color-red;
+    &::after {
+      @extend %icon-after;
+      content: "좋아요";
+      color: $color-red;
+    }
+  }
+}
+.btn-comment {
+  @extend %icon-btn;
+  background: url(../images/icon_comment.png) #fff no-repeat center;
+  background-size: 20px;
+  &:hover,
+  &.on {
+    background: url(../images/icon_comment_on.png) #fff no-repeat center 6px;
+    background-size: 14px;
+    border: 1px solid $color-secondary;
+    &::after {
+      @extend %icon-after;
+      content: "댓글";
+    }
+  }
+}
+.btn-share {
+  @extend %icon-btn;
+  background: url(../images/icon_share.png) #fff no-repeat center;
+  background-size: 20px;
+  &:hover,
+  &.on {
+    background: url(../images/icon_share_on.png) #fff no-repeat center 6px;
+    background-size: 14px;
+    border: 1px solid $color-secondary;
+    &::after {
+      @extend %icon-after;
+      content: "공유";
+    }
+  }
+}
+.btn-download {
+  @extend %icon-btn;
+  background: url(../images/icon_download.png) #fff no-repeat center;
+  background-size: 24px;
+  border: 0;
+  width: 48px;
+  height: 48px;
+  &:hover,
+  &.on {
+    background: url(../images/icon_download_on.png) #fff no-repeat center 8px;
+    background-size: 20px;
+    &::after {
+      @extend %icon-after;
+      content: "저장";
+    }
+  }
+}
+.btn-delete {
+  @extend %icon-btn;
+  background: url(../images/icon_delete.png) #fff no-repeat center;
+  background-size: 24px;
+  border: 0;
+  width: 48px;
+  height: 48px;
+  &:hover,
+  &.on {
+    background: url(../images/icon_delete_on.png) #fff no-repeat center 8px;
+    background-size: 20px;
+    &::after {
+      @extend %icon-after;
+      content: "삭제";
+    }
+  }
+}
+.btn-report {
+  @extend %icon-btn;
+  background: url(../images/icon_report.png) #fff no-repeat center;
+  background-size: 24px;
+  border: 0;
+  width: 48px;
+  height: 48px;
+  &:hover,
+  &.on {
+    background: url(../images/icon_report_on.png) #fff no-repeat center 8px;
+    background-size: 20px;
+    &::after {
+      @extend %icon-after;
+      content: "신고";
+    }
+  }
+}
+
+.btn-new-post {
+  @extend %icon-btn;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 25%;
+  box-shadow: 2px 4px 10px 5px rgba(0, 0, 0, 0.04);
+  background: url(../images/icon_new_post.png) #fff no-repeat center ;
+  background-size: 1.4rem;
+  border: none;
+  &:hover,
+  &.on {
+    box-shadow: 2px 4px 10px 5px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.btn-close {
+  display: block;
+  width: 2.5rem;
+  height: 2.5rem;
+  position: relative;
+  &:after,
+  &::before {
+    @include afterIcon;
+    width: 100%;
+    height: 2px;
+    background: #fff;
+    z-index: 10;
+    top: 50%;
+    left: -50%;
+    transform: translateX(50%) rotate(45deg);
+  }
+  &::before {
+    transform: translateX(50%) rotate(-45deg);
+  }
+}
+
+.locked {
+  position: relative;
+  padding-left: 1.2rem;
+  &:after {
+    @include afterIcon;
+    width: 1rem;
+    height: 1rem;
+    background: url(../images/icon_lock.png) no-repeat center;
+    background-size: contain;
+    left: 0;
+    top: 0;
+  }
+}
+
+%icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 33.33%;
+  font-size: 0.7rem;
+  gap: 4px;
+  padding: 0.8rem 0.4rem;
+  border-radius: 8px;
+  &:hover {
+    background: $color-gray-0;
+  }
+  img {
+    width: 70%;
+  }
+}
+.icon-facebook {
+  @extend %icon;
+}
+.icon-instagram {
+  @extend %icon;
+}
+.icon-kakaotalk {
+  @extend %icon;
+}
+
+.btn-up-img {
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  background: url(../images/icon_album.png) no-repeat center;
+  background-size: 20px;
+}

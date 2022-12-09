@@ -1,0 +1,179 @@
+.nav {
+  @include widHig(260px, 100vh);
+  position: relative;
+}
+
+ul.dep1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  > li {
+    width: 90%;
+    border-radius: 10px 0 0 10px;
+    transition: 0.2s;
+    &:hover {
+      background-color: $color-active;
+    }
+    a {
+      font-weight: 700;
+      display: block;
+      padding: 0.8rem;
+      padding-left: 3.5rem;
+      font-size: 1.2rem;
+      color: #fff;
+      font-weight: 500;
+      position: relative;
+      &:after {
+        @include afterIcon;
+        @include centerY;
+        left: 1rem;
+        width: 1.8rem;
+        height: 1.8rem;
+        background: url(../images/icon_attendance_w.png) no-repeat center;
+        background-size: cover;
+      }
+      &.fee:after {
+        background: url(../images/icon_fee_w.png) no-repeat center;
+        background-size: cover;
+      }
+      &.stats:after {
+        background: url(../images/icon_stats_w.png) no-repeat center;
+        background-size: cover;
+      }
+      &.member:after {
+        background: url(../images/icon_member_w.png) no-repeat center;
+        background-size: cover;
+      }
+      &.notice:after {
+        background: url(../images/icon_notice_w.png) no-repeat center;
+        background-size: cover;
+      }
+      &.community:after {
+        background: url(../images/icon_community_w.png) no-repeat center;
+        background-size: cover;
+      }
+      &.album:after {
+        background: url(../images/icon_album_w.png) no-repeat center;
+        background-size: cover;
+      }
+      &.vote:after {
+        background: url(../images/icon_vote_w.png) no-repeat center;
+        background-size: cover;
+      }
+      &.proposal:after {
+        background: url(../images/icon_proposal_w.png) no-repeat center;
+        background-size: cover;
+      }
+    }
+
+    &.active {
+      background: #fff;
+      a {
+        color: #333;
+        font-weight: 600;
+        &:after {
+          background: url(../images/icon_attendance.png) no-repeat center;
+          background-size: cover;
+        }
+        &.fee:after {
+          background: url(../images/icon_fee.png) no-repeat center;
+          background-size: cover;
+        }
+        &.stats:after {
+          background: url(../images/icon_stats.png) no-repeat center;
+          background-size: cover;
+        }
+        &.member:after {
+          background: url(../images/icon_member.png) no-repeat center;
+          background-size: cover;
+        }
+        &.notice:after {
+          background: url(../images/icon_notice.png) no-repeat center;
+          background-size: cover;
+        }
+        &.community:after {
+          background: url(../images/icon_community.png) no-repeat center;
+          background-size: cover;
+        }
+        &.album:after {
+          background: url(../images/icon_album.png) no-repeat center;
+          background-size: cover;
+        }
+        &.vote:after {
+          background: url(../images/icon_vote.png) no-repeat center;
+          background-size: cover;
+        }
+        &.proposal:after {
+          background: url(../images/icon_proposal.png) no-repeat center;
+          background-size: cover;
+        }
+      }
+    }
+  }
+}
+ul.dep2 {
+  > li {
+    &.active a {
+      color: $color-primary;
+    }
+    a {
+      font-size: 0.9rem;
+      padding: 0.4rem;
+      padding-left: 6rem;
+      font-weight: 600;
+      position: relative;
+
+      &::after {
+        @include afterIcon;
+        @include widHig(0.4rem, 0.4rem);
+        @include centerY;
+        border-radius: 50%;
+        left: 70px;
+        background: $color-secondary;
+      }
+    }
+  }
+}
+@keyframes swing {
+  0% {
+    transform: rotate(0deg);
+  }
+  33% {
+    transform: rotate(-35deg);
+  }
+  66% {
+    transform: rotate(20deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.open-chat-wrap {
+  @include centerX;
+  bottom: 2rem;
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  width: 80%;
+  &:hover {
+    img {
+      animation: swing 0.5s ease-out;
+    }
+  }
+  .open-chat {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+    img {
+      width: 60px;
+    }
+    span {
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+  }
+}

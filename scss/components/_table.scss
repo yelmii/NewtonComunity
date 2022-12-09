@@ -1,0 +1,115 @@
+table {
+  width: 100%;
+  th,
+  td {
+    font-weight: 600;
+    text-align: center;
+    button {
+      margin: 0 auto;
+    }
+  }
+}
+
+.calendar {
+  width: 100%;
+  border-collapse: collapse;
+  caption {
+    margin-bottom: 1rem;
+  }
+  th,
+  td {
+    width: 2rem;
+  }
+  thead {
+    tr {
+      //border-bottom: 1px solid $color-gray-2;
+      th {
+        padding-bottom: 0.4rem;
+      }
+    }
+  }
+  tbody {
+    tr {
+      td {
+        padding: 0.2rem;
+        text-align: center;
+        font-size: 0.8rem;
+        transition: 0.2s;
+        cursor: pointer;
+        &.on {
+          background: $color-primary;
+          color: $color-sub;
+          &:hover {
+            background: $color-primary;
+          }
+        }
+        &:hover {
+          background: $color-sub;
+        }
+      }
+    }
+  }
+}
+
+table.month-table {
+  width: 100%;
+  td {
+    border-radius: 10px;
+    border: 1px solid $color-gray-1;
+    font-size: 0.8rem;
+    text-align: center;
+    padding: 0.4rem 0;
+    font-weight: 600;
+    transition: 0.2s;
+    cursor: pointer;
+    &:hover,
+    &.on {
+      background: $color-primary;
+    }
+  }
+}
+
+.stats-table {
+  border-collapse: collapse;
+  th {
+    font-weight: 700;
+    background: $color-sub;
+    padding: 0.8rem 0;
+    
+  }
+  td {
+    padding: 0.8rem 0;
+    border-bottom: 1px solid $color-gray-1;
+  }
+}
+
+table.notice-list {
+  border-collapse: collapse;
+  th {
+    padding: 0.8rem 0;
+    font-weight: 500;
+    background: $color-gray-0;
+  }
+  td {
+    font-weight: 400;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid $color-gray-1;
+  }
+  
+}
+
+table.creat-table{
+  border-collapse: collapse;
+    th, td{
+        padding: 0.8rem;
+        border-bottom: 1px solid $color-gray-1;
+        border-top: 1px solid $color-gray-1;
+    }
+    th{
+        background: $color-sub;
+    }
+    td{
+        text-align: left;
+        //border: 1px solid $color-gray-1;
+    }
+}

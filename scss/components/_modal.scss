@@ -1,0 +1,128 @@
+.modal {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: $color-modal;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  &.vote{
+    align-items: center;
+    justify-content: center;
+  }
+  &.hidden {
+    display: none;
+  }
+  .modal-btn-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 1rem;
+    gap: 2rem;
+    .flex {
+      gap: 0.5rem;
+      .btn-download,
+      .btn-delete,
+      .btn-report {
+        //background: #fff;
+        padding: 0.6rem 1rem;
+        border-radius: 40px;
+        font-weight: 600;
+      }
+    }
+  }
+  .modal-main{
+    flex-grow: 2;
+    .img-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 86%;
+      img {
+        width: auto;
+        height: auto;
+        max-width: 880px;
+        max-height: 560px;
+        object-fit: contain;
+      }
+    }
+    
+  }
+
+  .modal-cont-wrap {
+    width: 50%;
+    max-width: 800px;
+    max-height: 80%;
+    overflow-y: scroll;
+    @include grayScrollbar;
+    background: #fff;
+    padding: 3rem 2rem;
+    border-radius: 8px;
+    box-shadow: 4px 8px 30px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .go-to-post-wrap {
+    background: rgba(0, 0, 0, 0.7);
+    a {
+      display: block;
+      padding: 1rem; 
+      color: #fff;
+      width: 90%;
+      &:hover{
+        text-decoration: underline;
+      }
+      .preview-content {
+        display: block;
+        margin-top: 0.4rem;
+        font-size: 0.8rem;
+        color: $color-gray-1;
+        @extend .ellipsis;
+        max-width: 90%;
+      }
+      &.btn-go-post {
+        opacity: 0.7;
+        font-size: 0.8rem;
+        display: block;
+        width: 10%;
+        transition: .2s;
+        &:hover{
+          opacity: 1;
+        }
+      }
+    }
+    .mini-img-wrap{
+      padding: 1rem;
+      ul{
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        li{
+         
+          a{
+            width: auto;
+            padding: 0;
+            height: 100px;
+            img{
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+            }
+          }
+        }
+        li.on{
+          border: 3px solid $color-secondary;
+        }
+      }
+    }
+    .flex{
+      align-items: flex-end;
+      gap: 10px;
+    }
+  }
+
+  
+}
+

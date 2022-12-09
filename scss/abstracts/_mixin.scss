@@ -1,0 +1,44 @@
+@mixin afterIcon {
+  content: "";
+  display: block;
+  position: absolute;
+}
+@mixin widHig($w: 100%, $h: 100%) {
+  width: $w;
+  height: $h;
+}
+@mixin centerX {
+  position: absolute;
+  transform: translateX(-50%);
+  left: 50%;
+}
+@mixin centerY {
+  position: absolute;
+  transform: translateY(-50%);
+  top: 50%;
+}
+@mixin centerXY {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+}
+
+@mixin font($weight: 500) {
+  font-family: "AppleSDGothicNeo";
+  font-weight: $weight;
+}
+
+@mixin grayScrollbar {
+  &::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  &::-webkit-scrollbar-thumb {
+    background-color: $color-gray-2;
+    border-radius: 2px;
+  }
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}

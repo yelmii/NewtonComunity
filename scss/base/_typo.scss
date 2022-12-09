@@ -1,0 +1,83 @@
+h1 {
+  padding: 50px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    a{
+        display: flex;
+        align-items: center;
+        width: 60%;
+    }
+}
+
+h2{
+    font-weight: 700;
+    font-size: 1.8rem;
+}
+
+h3.sub-title{
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+
+.date {
+    font-weight: 700;
+    letter-spacing: -1px;
+    border: none;
+    border-bottom: 2px solid $color-gray-4;
+    padding: 0;
+}
+
+.color-red{
+    color: $color-red;
+}
+.color-blue{
+    color: $color-blue;
+}
+.color-primary{
+    color: $color-primary;
+}
+
+.color-green{
+    color: $color-green;
+}
+.color-yellow{
+    color: $color-yellow;
+}
+.color-gray{
+    color: $color-gray-3;
+}
+.font-weight-700{
+    font-weight: 700;
+}
+.name{
+    font-size: 1.2rem;
+    font-weight: 600;
+    .sub{
+        font-size: 0.8rem;
+        font-weight: 400;
+    }
+}
+
+.a-hover:hover{
+    text-decoration: underline;
+    color: $color-primary;
+}
+
+.content-date{
+    font-size: 0.8rem;
+}
+.content-title{
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+.content{
+    line-height: 150%;
+}
+.vote-date{
+    font-size: 0.8rem;
+    color: $color-gray-3;
+    font-weight: 400;
+}
